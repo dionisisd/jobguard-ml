@@ -230,3 +230,6 @@ data/processed/*
 models/*
 !models/.gitkeep
 
+# Kaggle API key
+kaggle.json
+
